@@ -3,7 +3,11 @@
 
 import os
 
-ENTRY = 'I renamed every variable to data2 because naming things is the hardest problem in computer science, and I have now solved it permanently, 4,000 times.'
+ENTRY = (
+    "I renamed every variable to data2 because naming things is the "
+    "hardest problem in computer science, and I have now solved it "
+    "permanently, 4,000 times in a row."
+)
 
 
 def main() -> None:
